@@ -49,6 +49,7 @@ Inspired by [awesome](https://github.com/sindresorhus/awesome) lists.
 - [Our World in Data: Coffee](https://ourworldindata.org/explorers/global-food) - Global coffee production and consumption data.
 - [USDA Foreign Agricultural Service](https://apps.fas.usda.gov/psdonline/app/index.html) - Coffee production data by country.
 - [OpenStreetMap](https://wiki.openstreetmap.org/wiki/Tag:amenity%3Dcafe) - 1M+ cafe locations globally (free, open).
+- [Japanese Tea Brewing & Caffeine Data](https://github.com/carrabre/japanese-tea-brewing-and-caffeine-data) - CC-BY-4.0 CSV/JSON datasets comparing USDA/CSPI drip coffee, espresso, and cold brew caffeine benchmarks against 17 Japanese teas plus 21 brewing profiles and 36 matcha latte scaling ratios.
 
 ## Tools and Calculators
 
